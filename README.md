@@ -11,7 +11,7 @@
 ### `—— WHO`
 
 I lead all things technical during the day and take things apart for fun the rest
-of the time. CTO at [@washmore](https://github.com/washmore)
+of the time. CTO at [@washmore](https://github.com/washmoredevelopment)
 
 I learn by building. Pick something I don't understand, start constructing,
 hit a wall, research through it, keep going. Repeat until it works or until
